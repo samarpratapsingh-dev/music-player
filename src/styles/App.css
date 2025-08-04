@@ -1,0 +1,57 @@
+/* App.css */
+
+:root {
+  --bg-color: #121212;
+  --primary-color: #1db954;
+  --secondary-color: #282828;
+  --text-color: #ffffff;
+  --muted-color: #b3b3b3;
+  --border-radius: 12px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: all 0.3s ease-in-out;
+}
+
+.container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: var(--secondary-color);
+  border-radius: var(--border-radius);
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: var(--primary-color);
+}
+
+button {
+  background: var(--primary-color);
+  border: none;
+  padding: 0.6rem 1.2rem;
+  color: white;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background-color: #1ed760;
+}
+
+input[type="file"] {
+  color: white;
+}
+
+input[type="range"] {
+  width: 100%;
+  accent-color: var(--primary-color);
+}
